@@ -1,0 +1,8 @@
+{
+  "usage": [
+    {
+      "protocol_response": "{\"tool_calls\":[{\"name\":\"read\",\"arguments\":{\"path\":\"records/part_00.txt\",\"limit\":5000}},{\"name\":\"read\",\"arguments\":{\"path\":\"records/part_01.txt\",\"limit\":5000}},{\"name\":\"read\",\"arguments\":{\"path\":\"records/part_02.txt\",\"limit\":5000}},{\"name\":\"read\",\"arguments\":{\"path\":\"records/part_03.txt\",\"limit\":5000}}]}\n\n{\"tool_calls\":[{\"name\":\"read\",\"arguments\":{\"path\":\"records/part_04.txt\",\"limit\":5000}},{\"name\":\"read\",\"arguments\":{\"path\":\"records/part_05.txt\",\"limit\":5000}},{\"name\":\"read\",\"arguments\":{\"path\":\"records/part_06.txt\",\"limit\":5000}},{\"name\":\"read\",\"arguments\":{\"path\":\"records/part_07.txt\",\"limit\":5000}}]}",
+      "status": "error"
+    }
+  ]
+}

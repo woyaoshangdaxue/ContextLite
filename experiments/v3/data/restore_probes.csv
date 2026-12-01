@@ -1,0 +1,13 @@
+trace,strategy,path,actual_restore_success,method
+task_0_full,full,seed.json,True,active_view
+task_0_full,masking,seed.json,False,active_view_only
+task_0_full,v2,seed.json,False,v2_public_search_offline
+task_0_full,v3,seed.json,True,exact_path
+task_1_full,full,seed.json,True,active_view
+task_1_full,masking,seed.json,False,active_view_only
+task_1_full,v2,seed.json,False,v2_public_search_offline
+task_1_full,v3,seed.json,True,exact_path
+task_2_full,full,seed.json,True,active_view
+task_2_full,masking,seed.json,False,active_view_only
+task_2_full,v2,seed.json,False,v2_public_search_offline
+task_2_full,v3,seed.json,True,exact_path

@@ -1,0 +1,10 @@
+task,strategy,artifact_correct,normal_completion,status,latency,peak_context,peak_wire_input,tool_calls,successful_tool_calls,component_activation,state_contamination,recall_calls,recall_successful,duplicate_recall_requests,api_calls,provider_usage_calls,provider_input_tokens,provider_output_tokens,local_input_tokens,local_output_tokens,reported_credits,credits_reported_calls,credits_missing_calls,unknown_http_charges
+0,full,True,True,completed,31.665012400015257,8856,8747,14,14,{},False,0,0,0,5,0,,,22125,468,14.988732087999999,5,0,0
+0,compact,True,True,completed,31.28718880005181,8436,8327,14,14,"{""compact_serialization"": 28}",False,0,0,0,5,0,,,21454,422,10.893754959999999,5,0,0
+0,v3,True,True,completed,30.037038499955088,6366,6258,14,14,"{""structure"": 10, ""hard_keep"": 13, ""offload_view"": 1}",False,0,0,0,5,0,,,17210,516,8.858634047999999,5,0,0
+1,compact,True,True,completed,28.337169299949892,8456,8347,14,14,"{""compact_serialization"": 28}",False,0,0,0,5,0,,,21322,423,12.176008944,5,0,0
+1,v3,True,True,completed,31.459706399939023,6396,6288,14,14,"{""structure"": 10, ""hard_keep"": 13, ""offload_view"": 1}",False,0,0,0,5,0,,,17290,519,9.797340168,5,0,0
+1,full,True,True,completed,35.31877330003772,9012,8880,15,15,{},False,1,0,0,5,0,,,22659,543,12.93532856,5,0,0
+2,v3,True,True,completed,34.59779540007003,6253,6145,14,14,"{""structure"": 10, ""hard_keep"": 13, ""offload_view"": 1}",False,0,0,0,5,0,,,17003,420,11.477367703999999,5,0,0
+2,full,True,True,completed,29.350346500054002,9000,8891,14,14,{},False,0,0,0,5,0,,,22429,516,11.719947888,5,0,0
+2,compact,True,True,completed,25.148985799984075,8570,8456,14,14,"{""compact_serialization"": 27}",False,0,0,0,4,0,,,19981,451,10.087586695999999,4,0,0

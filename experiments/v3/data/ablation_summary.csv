@@ -1,0 +1,6 @@
+disabled,eligible,traces,cumulative_input_tokens,critical_visible,exact_ref_restored,recovered_hold,structure_actions,hard_keep_actions,offload_actions
+none,3,3,48065,3,3,3,30,39,3
+structure,3,3,63073,3,3,3,0,39,3
+evidence_protection,3,3,47127,0,3,3,30,0,6
+exact_index,3,3,48065,3,0,0,30,39,3
+recall_protection,3,3,48065,3,3,0,30,39,3

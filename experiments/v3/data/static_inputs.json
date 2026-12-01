@@ -1,0 +1,583 @@
+[
+  {
+    "id": 0,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:glob",
+    "text": "[\"packets/03172e12.json\", \"packets/08987acb.json\", \"packets/1db3743e.json\", \"packets/3baddadb.json\", \"packets/46d2dede.json\", \"packets/74c56acf.json\", \"packets/7b961d01.json\", \"packets/89677871.json\", \"packets/ea918f31.json\", \"packets/f98349c5.json\", \"seed.json\", \"selector.json\"]",
+    "ref": "e16f84912dfc075b93cac652"
+  },
+  {
+    "id": 1,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"seed.json\", \"offset\": 0, \"total_chars\": 400, \"text\": \"{\\\"key_4afceda20a6e\\\": \\\"tag_575ec45be2ce\\\", \\\"key_c012c8315962\\\": \\\"tag_98803e5f7ebb\\\", \\\"key_6ac4e6cd9b40\\\": \\\"tag_d76590117e37\\\", \\\"key_2fef34131339\\\": \\\"tag_d87d98cb0635\\\", \\\"key_0120ef81cdd4\\\": \\\"tag_cfb90ccb53c4\\\", \\\"key_37ba6e2feda1\\\": \\\"tag_c32e6c4881b4\\\", \\\"key_4df5b29ab7cc\\\": \\\"tag_8e80b68d5f78\\\", \\\"key_b0b0e8e419f9\\\": \\\"tag_d17272fd0e55\\\", \\\"key_86a59cd4e88f\\\": \\\"tag_79d22ece0340\\\", \\\"key_232950ba21c1\\\": \\\"tag_cfe473b6dfc2\\\"}\"}",
+    "ref": "c6280e761826ec666dbb0b47"
+  },
+  {
+    "id": 2,
+    "kind": "json",
+    "source": "seed.json",
+    "text": "{\"key_4afceda20a6e\": \"tag_575ec45be2ce\", \"key_c012c8315962\": \"tag_98803e5f7ebb\", \"key_6ac4e6cd9b40\": \"tag_d76590117e37\", \"key_2fef34131339\": \"tag_d87d98cb0635\", \"key_0120ef81cdd4\": \"tag_cfb90ccb53c4\", \"key_37ba6e2feda1\": \"tag_c32e6c4881b4\", \"key_4df5b29ab7cc\": \"tag_8e80b68d5f78\", \"key_b0b0e8e419f9\": \"tag_d17272fd0e55\", \"key_86a59cd4e88f\": \"tag_79d22ece0340\", \"key_232950ba21c1\": \"tag_cfe473b6dfc2\"}",
+    "ref": "74ec0038254f041e5979352b"
+  },
+  {
+    "id": 3,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/03172e12.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_4afceda20a6e\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_8667b7dde1f5\\\", \\\"value\\\": 87243}, {\\\"tag\\\": \\\"tag_575ec45be2ce\\\", \\\"value\\\": 97018}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_8667b7dde1f5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_575ec45be2ce\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_8667b7dde1f5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_575ec45be2ce\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_8667b7dde1f5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_575ec45be2ce\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_8667b7dde1f5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_575ec45be2ce\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_8667b7dde1f5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_575ec45be2ce\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_8667b7dde1f5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_575ec45be2ce\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "498cb722b8aeb17c6bd1d9ca"
+  },
+  {
+    "id": 4,
+    "kind": "json",
+    "source": "packets/03172e12.json",
+    "text": "{\"key\": \"key_4afceda20a6e\", \"records\": [{\"tag\": \"tag_8667b7dde1f5\", \"value\": 87243}, {\"tag\": \"tag_575ec45be2ce\", \"value\": 97018}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_8667b7dde1f5\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_575ec45be2ce\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_8667b7dde1f5\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_575ec45be2ce\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_8667b7dde1f5\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_575ec45be2ce\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_8667b7dde1f5\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_575ec45be2ce\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_8667b7dde1f5\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_575ec45be2ce\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_8667b7dde1f5\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_575ec45be2ce\", \"status\": \"reviewed\"}]}",
+    "ref": "4a8e8c043f5b9775af1ba129"
+  },
+  {
+    "id": 5,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/08987acb.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_c012c8315962\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_64e696aaf4fa\\\", \\\"value\\\": 30872}, {\\\"tag\\\": \\\"tag_98803e5f7ebb\\\", \\\"value\\\": 87517}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_64e696aaf4fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_98803e5f7ebb\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_64e696aaf4fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_98803e5f7ebb\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_64e696aaf4fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_98803e5f7ebb\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_64e696aaf4fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_98803e5f7ebb\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_64e696aaf4fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_98803e5f7ebb\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_64e696aaf4fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_98803e5f7ebb\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "ac9acecceddd6d6b346bd055"
+  },
+  {
+    "id": 6,
+    "kind": "json",
+    "source": "packets/08987acb.json",
+    "text": "{\"key\": \"key_c012c8315962\", \"records\": [{\"tag\": \"tag_64e696aaf4fa\", \"value\": 30872}, {\"tag\": \"tag_98803e5f7ebb\", \"value\": 87517}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_64e696aaf4fa\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_98803e5f7ebb\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_64e696aaf4fa\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_98803e5f7ebb\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_64e696aaf4fa\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_98803e5f7ebb\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_64e696aaf4fa\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_98803e5f7ebb\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_64e696aaf4fa\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_98803e5f7ebb\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_64e696aaf4fa\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_98803e5f7ebb\", \"status\": \"reviewed\"}]}",
+    "ref": "4797ea1fe26602ea452f3033"
+  },
+  {
+    "id": 7,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/1db3743e.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_4df5b29ab7cc\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_1de60aeb834e\\\", \\\"value\\\": 26058}, {\\\"tag\\\": \\\"tag_8e80b68d5f78\\\", \\\"value\\\": 61497}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_1de60aeb834e\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_8e80b68d5f78\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_1de60aeb834e\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_8e80b68d5f78\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_1de60aeb834e\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_8e80b68d5f78\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_1de60aeb834e\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_8e80b68d5f78\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_1de60aeb834e\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_8e80b68d5f78\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_1de60aeb834e\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_8e80b68d5f78\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "f8c065d9616dd90f753d2723"
+  },
+  {
+    "id": 8,
+    "kind": "json",
+    "source": "packets/1db3743e.json",
+    "text": "{\"key\": \"key_4df5b29ab7cc\", \"records\": [{\"tag\": \"tag_1de60aeb834e\", \"value\": 26058}, {\"tag\": \"tag_8e80b68d5f78\", \"value\": 61497}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_1de60aeb834e\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_8e80b68d5f78\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_1de60aeb834e\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_8e80b68d5f78\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_1de60aeb834e\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_8e80b68d5f78\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_1de60aeb834e\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_8e80b68d5f78\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_1de60aeb834e\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_8e80b68d5f78\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_1de60aeb834e\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_8e80b68d5f78\", \"status\": \"reviewed\"}]}",
+    "ref": "20a04413b942a58979507df3"
+  },
+  {
+    "id": 9,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/3baddadb.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_b0b0e8e419f9\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_d17272fd0e55\\\", \\\"value\\\": 94790}, {\\\"tag\\\": \\\"tag_1a7e49b26282\\\", \\\"value\\\": 43398}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_d17272fd0e55\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_1a7e49b26282\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_d17272fd0e55\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_1a7e49b26282\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_d17272fd0e55\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_1a7e49b26282\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_d17272fd0e55\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_1a7e49b26282\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_d17272fd0e55\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_1a7e49b26282\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_d17272fd0e55\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_1a7e49b26282\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "c9d65c092769ea10fe405817"
+  },
+  {
+    "id": 10,
+    "kind": "json",
+    "source": "packets/3baddadb.json",
+    "text": "{\"key\": \"key_b0b0e8e419f9\", \"records\": [{\"tag\": \"tag_d17272fd0e55\", \"value\": 94790}, {\"tag\": \"tag_1a7e49b26282\", \"value\": 43398}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_d17272fd0e55\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_1a7e49b26282\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_d17272fd0e55\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_1a7e49b26282\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_d17272fd0e55\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_1a7e49b26282\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_d17272fd0e55\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_1a7e49b26282\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_d17272fd0e55\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_1a7e49b26282\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_d17272fd0e55\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_1a7e49b26282\", \"status\": \"reviewed\"}]}",
+    "ref": "15976fb7ad41f06d8d345535"
+  },
+  {
+    "id": 11,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/46d2dede.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_6ac4e6cd9b40\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_0d6c1d1f2e96\\\", \\\"value\\\": 95261}, {\\\"tag\\\": \\\"tag_d76590117e37\\\", \\\"value\\\": 39672}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_0d6c1d1f2e96\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_d76590117e37\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_0d6c1d1f2e96\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_d76590117e37\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_0d6c1d1f2e96\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_d76590117e37\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_0d6c1d1f2e96\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_d76590117e37\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_0d6c1d1f2e96\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_d76590117e37\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_0d6c1d1f2e96\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_d76590117e37\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "e4f119c2fd3fdc679b1b2fbd"
+  },
+  {
+    "id": 12,
+    "kind": "json",
+    "source": "packets/46d2dede.json",
+    "text": "{\"key\": \"key_6ac4e6cd9b40\", \"records\": [{\"tag\": \"tag_0d6c1d1f2e96\", \"value\": 95261}, {\"tag\": \"tag_d76590117e37\", \"value\": 39672}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_0d6c1d1f2e96\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_d76590117e37\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_0d6c1d1f2e96\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_d76590117e37\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_0d6c1d1f2e96\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_d76590117e37\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_0d6c1d1f2e96\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_d76590117e37\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_0d6c1d1f2e96\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_d76590117e37\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_0d6c1d1f2e96\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_d76590117e37\", \"status\": \"reviewed\"}]}",
+    "ref": "6dc0846425a9515a3eb46fd4"
+  },
+  {
+    "id": 13,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/74c56acf.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_86a59cd4e88f\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_79d22ece0340\\\", \\\"value\\\": 33333}, {\\\"tag\\\": \\\"tag_73ac5aff4672\\\", \\\"value\\\": 64821}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_79d22ece0340\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_73ac5aff4672\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_79d22ece0340\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_73ac5aff4672\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_79d22ece0340\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_73ac5aff4672\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_79d22ece0340\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_73ac5aff4672\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_79d22ece0340\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_73ac5aff4672\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_79d22ece0340\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_73ac5aff4672\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "755a3f37b1997f6f95c37b17"
+  },
+  {
+    "id": 14,
+    "kind": "json",
+    "source": "packets/74c56acf.json",
+    "text": "{\"key\": \"key_86a59cd4e88f\", \"records\": [{\"tag\": \"tag_79d22ece0340\", \"value\": 33333}, {\"tag\": \"tag_73ac5aff4672\", \"value\": 64821}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_79d22ece0340\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_73ac5aff4672\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_79d22ece0340\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_73ac5aff4672\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_79d22ece0340\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_73ac5aff4672\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_79d22ece0340\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_73ac5aff4672\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_79d22ece0340\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_73ac5aff4672\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_79d22ece0340\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_73ac5aff4672\", \"status\": \"reviewed\"}]}",
+    "ref": "444c5e367de1279a374411c4"
+  },
+  {
+    "id": 15,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/7b961d01.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_0120ef81cdd4\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_cfb90ccb53c4\\\", \\\"value\\\": 41514}, {\\\"tag\\\": \\\"tag_fd28b019fcd0\\\", \\\"value\\\": 40044}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_cfb90ccb53c4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_fd28b019fcd0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_cfb90ccb53c4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_fd28b019fcd0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_cfb90ccb53c4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_fd28b019fcd0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_cfb90ccb53c4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_fd28b019fcd0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_cfb90ccb53c4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_fd28b019fcd0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_cfb90ccb53c4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_fd28b019fcd0\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "6ba1f875e2d4aaea6d0a2150"
+  },
+  {
+    "id": 16,
+    "kind": "json",
+    "source": "packets/7b961d01.json",
+    "text": "{\"key\": \"key_0120ef81cdd4\", \"records\": [{\"tag\": \"tag_cfb90ccb53c4\", \"value\": 41514}, {\"tag\": \"tag_fd28b019fcd0\", \"value\": 40044}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_cfb90ccb53c4\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_fd28b019fcd0\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_cfb90ccb53c4\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_fd28b019fcd0\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_cfb90ccb53c4\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_fd28b019fcd0\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_cfb90ccb53c4\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_fd28b019fcd0\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_cfb90ccb53c4\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_fd28b019fcd0\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_cfb90ccb53c4\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_fd28b019fcd0\", \"status\": \"reviewed\"}]}",
+    "ref": "8a3c0d9349520ca406482509"
+  },
+  {
+    "id": 17,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/89677871.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_37ba6e2feda1\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_466f231adcc8\\\", \\\"value\\\": 77638}, {\\\"tag\\\": \\\"tag_c32e6c4881b4\\\", \\\"value\\\": 64963}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_466f231adcc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_c32e6c4881b4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_466f231adcc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_c32e6c4881b4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_466f231adcc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_c32e6c4881b4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_466f231adcc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_c32e6c4881b4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_466f231adcc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_c32e6c4881b4\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_466f231adcc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_c32e6c4881b4\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "15235220622cb97f2b999412"
+  },
+  {
+    "id": 18,
+    "kind": "json",
+    "source": "packets/89677871.json",
+    "text": "{\"key\": \"key_37ba6e2feda1\", \"records\": [{\"tag\": \"tag_466f231adcc8\", \"value\": 77638}, {\"tag\": \"tag_c32e6c4881b4\", \"value\": 64963}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_466f231adcc8\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_c32e6c4881b4\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_466f231adcc8\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_c32e6c4881b4\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_466f231adcc8\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_c32e6c4881b4\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_466f231adcc8\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_c32e6c4881b4\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_466f231adcc8\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_c32e6c4881b4\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_466f231adcc8\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_c32e6c4881b4\", \"status\": \"reviewed\"}]}",
+    "ref": "35fddf64b8bc2f820420c994"
+  },
+  {
+    "id": 19,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/ea918f31.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_232950ba21c1\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_cfe473b6dfc2\\\", \\\"value\\\": 83851}, {\\\"tag\\\": \\\"tag_74097ef60e9b\\\", \\\"value\\\": 79438}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_cfe473b6dfc2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_74097ef60e9b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_cfe473b6dfc2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_74097ef60e9b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_cfe473b6dfc2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_74097ef60e9b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_cfe473b6dfc2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_74097ef60e9b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_cfe473b6dfc2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_74097ef60e9b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_cfe473b6dfc2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_74097ef60e9b\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "c9eacedc87524a61e9ff3ad7"
+  },
+  {
+    "id": 20,
+    "kind": "json",
+    "source": "packets/ea918f31.json",
+    "text": "{\"key\": \"key_232950ba21c1\", \"records\": [{\"tag\": \"tag_cfe473b6dfc2\", \"value\": 83851}, {\"tag\": \"tag_74097ef60e9b\", \"value\": 79438}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_cfe473b6dfc2\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_74097ef60e9b\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_cfe473b6dfc2\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_74097ef60e9b\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_cfe473b6dfc2\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_74097ef60e9b\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_cfe473b6dfc2\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_74097ef60e9b\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_cfe473b6dfc2\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_74097ef60e9b\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_cfe473b6dfc2\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_74097ef60e9b\", \"status\": \"reviewed\"}]}",
+    "ref": "14ec5fd2d695815022b0ea0e"
+  },
+  {
+    "id": 21,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/f98349c5.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_2fef34131339\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_6fe8ea6c2e41\\\", \\\"value\\\": 87931}, {\\\"tag\\\": \\\"tag_d87d98cb0635\\\", \\\"value\\\": 11198}], \\\"source\\\": \\\"evidence_join_seed_0\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_6fe8ea6c2e41\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_d87d98cb0635\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_6fe8ea6c2e41\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_d87d98cb0635\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_6fe8ea6c2e41\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_d87d98cb0635\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_6fe8ea6c2e41\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_d87d98cb0635\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_6fe8ea6c2e41\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_d87d98cb0635\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_6fe8ea6c2e41\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_d87d98cb0635\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "dd8e729f5580041ef04193c0"
+  },
+  {
+    "id": 22,
+    "kind": "json",
+    "source": "packets/f98349c5.json",
+    "text": "{\"key\": \"key_2fef34131339\", \"records\": [{\"tag\": \"tag_6fe8ea6c2e41\", \"value\": 87931}, {\"tag\": \"tag_d87d98cb0635\", \"value\": 11198}], \"source\": \"evidence_join_seed_0\", \"audit\": [{\"event\": 0, \"tag\": \"tag_6fe8ea6c2e41\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_d87d98cb0635\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_6fe8ea6c2e41\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_d87d98cb0635\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_6fe8ea6c2e41\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_d87d98cb0635\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_6fe8ea6c2e41\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_d87d98cb0635\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_6fe8ea6c2e41\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_d87d98cb0635\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_6fe8ea6c2e41\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_d87d98cb0635\", \"status\": \"reviewed\"}]}",
+    "ref": "d76eb8c1c2e73a8553fc90ce"
+  },
+  {
+    "id": 23,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:read",
+    "text": "{\"path\": \"selector.json\", \"offset\": 0, \"total_chars\": 99, \"text\": \"{\\\"required_keys\\\": [\\\"key_4df5b29ab7cc\\\", \\\"key_c012c8315962\\\", \\\"key_6ac4e6cd9b40\\\", \\\"key_0120ef81cdd4\\\"]}\"}",
+    "ref": "200ff195fa6226c362c7a898"
+  },
+  {
+    "id": 24,
+    "kind": "json",
+    "source": "selector.json",
+    "text": "{\"required_keys\": [\"key_4df5b29ab7cc\", \"key_c012c8315962\", \"key_6ac4e6cd9b40\", \"key_0120ef81cdd4\"]}",
+    "ref": "b71631e9f04d63f00b3c0cda"
+  },
+  {
+    "id": 25,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_0_full\\trace.json:tool:write",
+    "text": "{\"path\": \"answer.json\", \"chars\": 108}",
+    "ref": "add45e09cc53aecdf8af18e3"
+  },
+  {
+    "id": 26,
+    "kind": "text",
+    "source": "public_task",
+    "text": "Read seed.json ONCE to retain tag mappings, then read every packets/*.json. Only after all packet reads can selector.json be opened. Select each requested key value using its original tag mapping. Write answer.json with exactly the keys announced by selector.json. Values are arbitrary source data, never infer from filenames. Verify the artifact.",
+    "ref": "9cb98dfb847e95628efb80a9"
+  },
+  {
+    "id": 27,
+    "kind": "log",
+    "source": "rendered_actual_usage_log",
+    "text": "event 0 kind=agent status=unsupported_native_tools input=1051 output=0\nevent 1 kind=agent status=ok input=1179 output=83\nevent 2 kind=agent status=ok input=1343 output=83\nevent 3 kind=agent status=ok input=1682 output=270\nevent 4 kind=agent status=ok input=8159 output=33\nevent 5 kind=agent status=ok input=8301 output=105\n",
+    "ref": "555123b8fd4e792099767ea7"
+  },
+  {
+    "id": 28,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:glob",
+    "text": "[\"packets/26829c72.json\", \"packets/30ccfdfb.json\", \"packets/34a2b3d7.json\", \"packets/3ae63b56.json\", \"packets/426be4be.json\", \"packets/574aa8cd.json\", \"packets/6fcf084f.json\", \"packets/9b291495.json\", \"packets/b48dbb60.json\", \"packets/f21b66ba.json\", \"seed.json\", \"selector.json\"]",
+    "ref": "dfed2d47d7e823ebda738f30"
+  },
+  {
+    "id": 29,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"seed.json\", \"offset\": 0, \"total_chars\": 400, \"text\": \"{\\\"key_57d1433260ab\\\": \\\"tag_37696fd91ef5\\\", \\\"key_f7b337e9b815\\\": \\\"tag_7f23cd0d57b0\\\", \\\"key_c34e5cc1f649\\\": \\\"tag_be6c0d492e7b\\\", \\\"key_9b7f9fe16b20\\\": \\\"tag_19ed2e537f98\\\", \\\"key_51e93ff9e6e9\\\": \\\"tag_bd0d835f9204\\\", \\\"key_b9f75b230f95\\\": \\\"tag_5814afce9cc3\\\", \\\"key_70be7ec99d51\\\": \\\"tag_f923e940a16b\\\", \\\"key_385c5cb59c8c\\\": \\\"tag_9e42d493e2fa\\\", \\\"key_0170a453faa8\\\": \\\"tag_2d2a709f0e0d\\\", \\\"key_2510e2626baa\\\": \\\"tag_80d04150dbff\\\"}\"}",
+    "ref": "56c57077d406938fb4221f9d"
+  },
+  {
+    "id": 30,
+    "kind": "json",
+    "source": "seed.json",
+    "text": "{\"key_57d1433260ab\": \"tag_37696fd91ef5\", \"key_f7b337e9b815\": \"tag_7f23cd0d57b0\", \"key_c34e5cc1f649\": \"tag_be6c0d492e7b\", \"key_9b7f9fe16b20\": \"tag_19ed2e537f98\", \"key_51e93ff9e6e9\": \"tag_bd0d835f9204\", \"key_b9f75b230f95\": \"tag_5814afce9cc3\", \"key_70be7ec99d51\": \"tag_f923e940a16b\", \"key_385c5cb59c8c\": \"tag_9e42d493e2fa\", \"key_0170a453faa8\": \"tag_2d2a709f0e0d\", \"key_2510e2626baa\": \"tag_80d04150dbff\"}",
+    "ref": "8da1ee447f98963f2525e372"
+  },
+  {
+    "id": 31,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/26829c72.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_51e93ff9e6e9\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_e1ae4db67f00\\\", \\\"value\\\": 97630}, {\\\"tag\\\": \\\"tag_bd0d835f9204\\\", \\\"value\\\": 17219}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_e1ae4db67f00\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_bd0d835f9204\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_e1ae4db67f00\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_bd0d835f9204\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_e1ae4db67f00\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_bd0d835f9204\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_e1ae4db67f00\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_bd0d835f9204\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_e1ae4db67f00\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_bd0d835f9204\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_e1ae4db67f00\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_bd0d835f9204\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "0688be7e7b82555bc46b958f"
+  },
+  {
+    "id": 32,
+    "kind": "json",
+    "source": "packets/26829c72.json",
+    "text": "{\"key\": \"key_51e93ff9e6e9\", \"records\": [{\"tag\": \"tag_e1ae4db67f00\", \"value\": 97630}, {\"tag\": \"tag_bd0d835f9204\", \"value\": 17219}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_e1ae4db67f00\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_bd0d835f9204\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_e1ae4db67f00\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_bd0d835f9204\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_e1ae4db67f00\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_bd0d835f9204\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_e1ae4db67f00\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_bd0d835f9204\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_e1ae4db67f00\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_bd0d835f9204\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_e1ae4db67f00\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_bd0d835f9204\", \"status\": \"reviewed\"}]}",
+    "ref": "90f8c5b59f1fe0a56fdfbc6d"
+  },
+  {
+    "id": 33,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/30ccfdfb.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_385c5cb59c8c\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_9e42d493e2fa\\\", \\\"value\\\": 31096}, {\\\"tag\\\": \\\"tag_554a17920261\\\", \\\"value\\\": 39742}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_9e42d493e2fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_554a17920261\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_9e42d493e2fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_554a17920261\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_9e42d493e2fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_554a17920261\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_9e42d493e2fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_554a17920261\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_9e42d493e2fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_554a17920261\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_9e42d493e2fa\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_554a17920261\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "d05a35e2924152b5533e90b4"
+  },
+  {
+    "id": 34,
+    "kind": "json",
+    "source": "packets/30ccfdfb.json",
+    "text": "{\"key\": \"key_385c5cb59c8c\", \"records\": [{\"tag\": \"tag_9e42d493e2fa\", \"value\": 31096}, {\"tag\": \"tag_554a17920261\", \"value\": 39742}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_9e42d493e2fa\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_554a17920261\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_9e42d493e2fa\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_554a17920261\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_9e42d493e2fa\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_554a17920261\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_9e42d493e2fa\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_554a17920261\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_9e42d493e2fa\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_554a17920261\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_9e42d493e2fa\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_554a17920261\", \"status\": \"reviewed\"}]}",
+    "ref": "2ee107539af14de15b697295"
+  },
+  {
+    "id": 35,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/34a2b3d7.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_2510e2626baa\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_80d04150dbff\\\", \\\"value\\\": 18747}, {\\\"tag\\\": \\\"tag_50fe476008b2\\\", \\\"value\\\": 88682}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_80d04150dbff\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_50fe476008b2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_80d04150dbff\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_50fe476008b2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_80d04150dbff\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_50fe476008b2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_80d04150dbff\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_50fe476008b2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_80d04150dbff\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_50fe476008b2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_80d04150dbff\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_50fe476008b2\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "be7c93bb5bc2e170aa0b4824"
+  },
+  {
+    "id": 36,
+    "kind": "json",
+    "source": "packets/34a2b3d7.json",
+    "text": "{\"key\": \"key_2510e2626baa\", \"records\": [{\"tag\": \"tag_80d04150dbff\", \"value\": 18747}, {\"tag\": \"tag_50fe476008b2\", \"value\": 88682}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_80d04150dbff\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_50fe476008b2\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_80d04150dbff\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_50fe476008b2\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_80d04150dbff\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_50fe476008b2\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_80d04150dbff\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_50fe476008b2\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_80d04150dbff\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_50fe476008b2\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_80d04150dbff\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_50fe476008b2\", \"status\": \"reviewed\"}]}",
+    "ref": "00f32b5e9f250610a00b2b1a"
+  },
+  {
+    "id": 37,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/3ae63b56.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_b9f75b230f95\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_9ba168fe8fc8\\\", \\\"value\\\": 15182}, {\\\"tag\\\": \\\"tag_5814afce9cc3\\\", \\\"value\\\": 18215}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_9ba168fe8fc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_5814afce9cc3\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_9ba168fe8fc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_5814afce9cc3\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_9ba168fe8fc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_5814afce9cc3\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_9ba168fe8fc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_5814afce9cc3\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_9ba168fe8fc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_5814afce9cc3\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_9ba168fe8fc8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_5814afce9cc3\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "5d25b9cc79805fab560b059d"
+  },
+  {
+    "id": 38,
+    "kind": "json",
+    "source": "packets/3ae63b56.json",
+    "text": "{\"key\": \"key_b9f75b230f95\", \"records\": [{\"tag\": \"tag_9ba168fe8fc8\", \"value\": 15182}, {\"tag\": \"tag_5814afce9cc3\", \"value\": 18215}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_9ba168fe8fc8\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_5814afce9cc3\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_9ba168fe8fc8\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_5814afce9cc3\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_9ba168fe8fc8\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_5814afce9cc3\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_9ba168fe8fc8\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_5814afce9cc3\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_9ba168fe8fc8\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_5814afce9cc3\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_9ba168fe8fc8\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_5814afce9cc3\", \"status\": \"reviewed\"}]}",
+    "ref": "465b8e84b3e7127141742c58"
+  },
+  {
+    "id": 39,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/426be4be.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_c34e5cc1f649\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_be6c0d492e7b\\\", \\\"value\\\": 57548}, {\\\"tag\\\": \\\"tag_6ea9e80cfd69\\\", \\\"value\\\": 98765}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_be6c0d492e7b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_6ea9e80cfd69\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_be6c0d492e7b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_6ea9e80cfd69\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_be6c0d492e7b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_6ea9e80cfd69\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_be6c0d492e7b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_6ea9e80cfd69\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_be6c0d492e7b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_6ea9e80cfd69\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_be6c0d492e7b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_6ea9e80cfd69\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "0d5b3bfd44079978d6eb6bb5"
+  },
+  {
+    "id": 40,
+    "kind": "json",
+    "source": "packets/426be4be.json",
+    "text": "{\"key\": \"key_c34e5cc1f649\", \"records\": [{\"tag\": \"tag_be6c0d492e7b\", \"value\": 57548}, {\"tag\": \"tag_6ea9e80cfd69\", \"value\": 98765}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_be6c0d492e7b\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_6ea9e80cfd69\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_be6c0d492e7b\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_6ea9e80cfd69\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_be6c0d492e7b\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_6ea9e80cfd69\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_be6c0d492e7b\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_6ea9e80cfd69\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_be6c0d492e7b\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_6ea9e80cfd69\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_be6c0d492e7b\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_6ea9e80cfd69\", \"status\": \"reviewed\"}]}",
+    "ref": "9ac38eee11705ea4472c84d0"
+  },
+  {
+    "id": 41,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/574aa8cd.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_57d1433260ab\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_7d82a750d212\\\", \\\"value\\\": 21560}, {\\\"tag\\\": \\\"tag_37696fd91ef5\\\", \\\"value\\\": 53449}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_7d82a750d212\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_37696fd91ef5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_7d82a750d212\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_37696fd91ef5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_7d82a750d212\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_37696fd91ef5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_7d82a750d212\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_37696fd91ef5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_7d82a750d212\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_37696fd91ef5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_7d82a750d212\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_37696fd91ef5\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "2b912d04d0864bb065a3d9a7"
+  },
+  {
+    "id": 42,
+    "kind": "json",
+    "source": "packets/574aa8cd.json",
+    "text": "{\"key\": \"key_57d1433260ab\", \"records\": [{\"tag\": \"tag_7d82a750d212\", \"value\": 21560}, {\"tag\": \"tag_37696fd91ef5\", \"value\": 53449}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_7d82a750d212\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_37696fd91ef5\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_7d82a750d212\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_37696fd91ef5\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_7d82a750d212\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_37696fd91ef5\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_7d82a750d212\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_37696fd91ef5\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_7d82a750d212\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_37696fd91ef5\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_7d82a750d212\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_37696fd91ef5\", \"status\": \"reviewed\"}]}",
+    "ref": "fd0dbffc1b5eab92d3452d8a"
+  },
+  {
+    "id": 43,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/6fcf084f.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_9b7f9fe16b20\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_19ed2e537f98\\\", \\\"value\\\": 12496}, {\\\"tag\\\": \\\"tag_91d82f7ebc40\\\", \\\"value\\\": 91110}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_19ed2e537f98\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_91d82f7ebc40\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_19ed2e537f98\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_91d82f7ebc40\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_19ed2e537f98\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_91d82f7ebc40\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_19ed2e537f98\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_91d82f7ebc40\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_19ed2e537f98\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_91d82f7ebc40\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_19ed2e537f98\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_91d82f7ebc40\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "aa805a84d5f556b7f4c09799"
+  },
+  {
+    "id": 44,
+    "kind": "json",
+    "source": "packets/6fcf084f.json",
+    "text": "{\"key\": \"key_9b7f9fe16b20\", \"records\": [{\"tag\": \"tag_19ed2e537f98\", \"value\": 12496}, {\"tag\": \"tag_91d82f7ebc40\", \"value\": 91110}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_19ed2e537f98\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_91d82f7ebc40\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_19ed2e537f98\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_91d82f7ebc40\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_19ed2e537f98\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_91d82f7ebc40\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_19ed2e537f98\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_91d82f7ebc40\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_19ed2e537f98\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_91d82f7ebc40\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_19ed2e537f98\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_91d82f7ebc40\", \"status\": \"reviewed\"}]}",
+    "ref": "22dfe84af322e6ba92285ac7"
+  },
+  {
+    "id": 45,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/9b291495.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_0170a453faa8\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_51384237ed7d\\\", \\\"value\\\": 24813}, {\\\"tag\\\": \\\"tag_2d2a709f0e0d\\\", \\\"value\\\": 46450}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_51384237ed7d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_2d2a709f0e0d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_51384237ed7d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_2d2a709f0e0d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_51384237ed7d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_2d2a709f0e0d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_51384237ed7d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_2d2a709f0e0d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_51384237ed7d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_2d2a709f0e0d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_51384237ed7d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_2d2a709f0e0d\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "5c817b1a002a0f68630fd9ef"
+  },
+  {
+    "id": 46,
+    "kind": "json",
+    "source": "packets/9b291495.json",
+    "text": "{\"key\": \"key_0170a453faa8\", \"records\": [{\"tag\": \"tag_51384237ed7d\", \"value\": 24813}, {\"tag\": \"tag_2d2a709f0e0d\", \"value\": 46450}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_51384237ed7d\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_2d2a709f0e0d\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_51384237ed7d\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_2d2a709f0e0d\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_51384237ed7d\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_2d2a709f0e0d\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_51384237ed7d\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_2d2a709f0e0d\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_51384237ed7d\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_2d2a709f0e0d\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_51384237ed7d\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_2d2a709f0e0d\", \"status\": \"reviewed\"}]}",
+    "ref": "da7aeb6fd207627774329ab7"
+  },
+  {
+    "id": 47,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/b48dbb60.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_70be7ec99d51\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_046a937460e5\\\", \\\"value\\\": 32838}, {\\\"tag\\\": \\\"tag_f923e940a16b\\\", \\\"value\\\": 77841}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_046a937460e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_f923e940a16b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_046a937460e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_f923e940a16b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_046a937460e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_f923e940a16b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_046a937460e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_f923e940a16b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_046a937460e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_f923e940a16b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_046a937460e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_f923e940a16b\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "8e2d8da96b7b91a275ba50dc"
+  },
+  {
+    "id": 48,
+    "kind": "json",
+    "source": "packets/b48dbb60.json",
+    "text": "{\"key\": \"key_70be7ec99d51\", \"records\": [{\"tag\": \"tag_046a937460e5\", \"value\": 32838}, {\"tag\": \"tag_f923e940a16b\", \"value\": 77841}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_046a937460e5\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_f923e940a16b\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_046a937460e5\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_f923e940a16b\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_046a937460e5\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_f923e940a16b\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_046a937460e5\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_f923e940a16b\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_046a937460e5\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_f923e940a16b\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_046a937460e5\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_f923e940a16b\", \"status\": \"reviewed\"}]}",
+    "ref": "9a34a87199c788b595575979"
+  },
+  {
+    "id": 49,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/f21b66ba.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_f7b337e9b815\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_307b94eb3a10\\\", \\\"value\\\": 63638}, {\\\"tag\\\": \\\"tag_7f23cd0d57b0\\\", \\\"value\\\": 31586}], \\\"source\\\": \\\"evidence_join_seed_1\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_307b94eb3a10\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_7f23cd0d57b0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_307b94eb3a10\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_7f23cd0d57b0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_307b94eb3a10\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_7f23cd0d57b0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_307b94eb3a10\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_7f23cd0d57b0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_307b94eb3a10\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_7f23cd0d57b0\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_307b94eb3a10\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_7f23cd0d57b0\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "980f26d321429a9f7a6477f5"
+  },
+  {
+    "id": 50,
+    "kind": "json",
+    "source": "packets/f21b66ba.json",
+    "text": "{\"key\": \"key_f7b337e9b815\", \"records\": [{\"tag\": \"tag_307b94eb3a10\", \"value\": 63638}, {\"tag\": \"tag_7f23cd0d57b0\", \"value\": 31586}], \"source\": \"evidence_join_seed_1\", \"audit\": [{\"event\": 0, \"tag\": \"tag_307b94eb3a10\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_7f23cd0d57b0\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_307b94eb3a10\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_7f23cd0d57b0\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_307b94eb3a10\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_7f23cd0d57b0\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_307b94eb3a10\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_7f23cd0d57b0\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_307b94eb3a10\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_7f23cd0d57b0\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_307b94eb3a10\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_7f23cd0d57b0\", \"status\": \"reviewed\"}]}",
+    "ref": "4390839049355e19234a47ee"
+  },
+  {
+    "id": 51,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:read",
+    "text": "{\"path\": \"selector.json\", \"offset\": 0, \"total_chars\": 99, \"text\": \"{\\\"required_keys\\\": [\\\"key_70be7ec99d51\\\", \\\"key_c34e5cc1f649\\\", \\\"key_b9f75b230f95\\\", \\\"key_f7b337e9b815\\\"]}\"}",
+    "ref": "6769417becc55e6badb7114f"
+  },
+  {
+    "id": 52,
+    "kind": "json",
+    "source": "selector.json",
+    "text": "{\"required_keys\": [\"key_70be7ec99d51\", \"key_c34e5cc1f649\", \"key_b9f75b230f95\", \"key_f7b337e9b815\"]}",
+    "ref": "ad109fcc25678672ecf47baa"
+  },
+  {
+    "id": 53,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_1_full\\trace.json:tool:write",
+    "text": "{\"path\": \"answer.json\", \"chars\": 119}",
+    "ref": "1046c9135f30cd69d1c86d81"
+  },
+  {
+    "id": 54,
+    "kind": "log",
+    "source": "rendered_actual_usage_log",
+    "text": "event 0 kind=agent status=ok input=1179 output=83\nevent 1 kind=agent status=ok input=1347 output=33\nevent 2 kind=agent status=ok input=1694 output=224\nevent 3 kind=agent status=ok input=8173 output=38\nevent 4 kind=agent status=ok input=8314 output=120\n",
+    "ref": "b12930d4baa15b99e1d3e7e8"
+  },
+  {
+    "id": 55,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:glob",
+    "text": "[\"packets/07bf7439.json\", \"packets/14e903a8.json\", \"packets/65811880.json\", \"packets/712d237b.json\", \"packets/8e70522d.json\", \"packets/9c11c716.json\", \"packets/b251dd64.json\", \"packets/b5d8662e.json\", \"packets/b9b2f94a.json\", \"packets/e0919642.json\", \"seed.json\", \"selector.json\"]",
+    "ref": "c7c68f6381f22b7c0c773f0a"
+  },
+  {
+    "id": 56,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"seed.json\", \"offset\": 0, \"total_chars\": 400, \"text\": \"{\\\"key_d7dbe9f7259f\\\": \\\"tag_abd30e91dd8c\\\", \\\"key_1f0fe135441d\\\": \\\"tag_97915e3a95e8\\\", \\\"key_72fd2d5e669d\\\": \\\"tag_983a50f9d5e5\\\", \\\"key_7b0b98f4de8f\\\": \\\"tag_0f03c3420535\\\", \\\"key_355ec1001433\\\": \\\"tag_98c28925ce22\\\", \\\"key_6d22200593f9\\\": \\\"tag_c307533f52f2\\\", \\\"key_a672b5155272\\\": \\\"tag_0777e179da9d\\\", \\\"key_6b234f5b4495\\\": \\\"tag_6c1c4c2b2b17\\\", \\\"key_74958ff4a78f\\\": \\\"tag_20a0c7ea8038\\\", \\\"key_c36b57696d87\\\": \\\"tag_48cf07a5fdd8\\\"}\"}",
+    "ref": "ec5045ddbcb0dff5a4a07b50"
+  },
+  {
+    "id": 57,
+    "kind": "json",
+    "source": "seed.json",
+    "text": "{\"key_d7dbe9f7259f\": \"tag_abd30e91dd8c\", \"key_1f0fe135441d\": \"tag_97915e3a95e8\", \"key_72fd2d5e669d\": \"tag_983a50f9d5e5\", \"key_7b0b98f4de8f\": \"tag_0f03c3420535\", \"key_355ec1001433\": \"tag_98c28925ce22\", \"key_6d22200593f9\": \"tag_c307533f52f2\", \"key_a672b5155272\": \"tag_0777e179da9d\", \"key_6b234f5b4495\": \"tag_6c1c4c2b2b17\", \"key_74958ff4a78f\": \"tag_20a0c7ea8038\", \"key_c36b57696d87\": \"tag_48cf07a5fdd8\"}",
+    "ref": "8da461524977b4128922f46f"
+  },
+  {
+    "id": 58,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/07bf7439.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_d7dbe9f7259f\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_abd30e91dd8c\\\", \\\"value\\\": 17660}, {\\\"tag\\\": \\\"tag_85c8be4a6066\\\", \\\"value\\\": 55612}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_abd30e91dd8c\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_85c8be4a6066\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_abd30e91dd8c\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_85c8be4a6066\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_abd30e91dd8c\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_85c8be4a6066\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_abd30e91dd8c\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_85c8be4a6066\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_abd30e91dd8c\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_85c8be4a6066\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_abd30e91dd8c\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_85c8be4a6066\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "5a407c8aa64475842d071766"
+  },
+  {
+    "id": 59,
+    "kind": "json",
+    "source": "packets/07bf7439.json",
+    "text": "{\"key\": \"key_d7dbe9f7259f\", \"records\": [{\"tag\": \"tag_abd30e91dd8c\", \"value\": 17660}, {\"tag\": \"tag_85c8be4a6066\", \"value\": 55612}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_abd30e91dd8c\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_85c8be4a6066\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_abd30e91dd8c\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_85c8be4a6066\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_abd30e91dd8c\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_85c8be4a6066\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_abd30e91dd8c\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_85c8be4a6066\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_abd30e91dd8c\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_85c8be4a6066\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_abd30e91dd8c\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_85c8be4a6066\", \"status\": \"reviewed\"}]}",
+    "ref": "0846d46105aae42e7a38330e"
+  },
+  {
+    "id": 60,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/14e903a8.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_355ec1001433\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_13ffbe023467\\\", \\\"value\\\": 93994}, {\\\"tag\\\": \\\"tag_98c28925ce22\\\", \\\"value\\\": 40774}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_13ffbe023467\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_98c28925ce22\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_13ffbe023467\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_98c28925ce22\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_13ffbe023467\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_98c28925ce22\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_13ffbe023467\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_98c28925ce22\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_13ffbe023467\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_98c28925ce22\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_13ffbe023467\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_98c28925ce22\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "1328318dc2c88d98f8f0f836"
+  },
+  {
+    "id": 61,
+    "kind": "json",
+    "source": "packets/14e903a8.json",
+    "text": "{\"key\": \"key_355ec1001433\", \"records\": [{\"tag\": \"tag_13ffbe023467\", \"value\": 93994}, {\"tag\": \"tag_98c28925ce22\", \"value\": 40774}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_13ffbe023467\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_98c28925ce22\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_13ffbe023467\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_98c28925ce22\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_13ffbe023467\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_98c28925ce22\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_13ffbe023467\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_98c28925ce22\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_13ffbe023467\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_98c28925ce22\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_13ffbe023467\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_98c28925ce22\", \"status\": \"reviewed\"}]}",
+    "ref": "ddf93f4e9e21b8c142ac0e61"
+  },
+  {
+    "id": 62,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/65811880.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_74958ff4a78f\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_3685d4f8b60a\\\", \\\"value\\\": 46262}, {\\\"tag\\\": \\\"tag_20a0c7ea8038\\\", \\\"value\\\": 42657}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_3685d4f8b60a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_20a0c7ea8038\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_3685d4f8b60a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_20a0c7ea8038\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_3685d4f8b60a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_20a0c7ea8038\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_3685d4f8b60a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_20a0c7ea8038\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_3685d4f8b60a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_20a0c7ea8038\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_3685d4f8b60a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_20a0c7ea8038\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "47e1efe1f4e3a91adc5501da"
+  },
+  {
+    "id": 63,
+    "kind": "json",
+    "source": "packets/65811880.json",
+    "text": "{\"key\": \"key_74958ff4a78f\", \"records\": [{\"tag\": \"tag_3685d4f8b60a\", \"value\": 46262}, {\"tag\": \"tag_20a0c7ea8038\", \"value\": 42657}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_3685d4f8b60a\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_20a0c7ea8038\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_3685d4f8b60a\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_20a0c7ea8038\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_3685d4f8b60a\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_20a0c7ea8038\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_3685d4f8b60a\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_20a0c7ea8038\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_3685d4f8b60a\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_20a0c7ea8038\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_3685d4f8b60a\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_20a0c7ea8038\", \"status\": \"reviewed\"}]}",
+    "ref": "04e756fc8ef6978151c7b444"
+  },
+  {
+    "id": 64,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/712d237b.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_a672b5155272\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_6778a5c9c466\\\", \\\"value\\\": 28986}, {\\\"tag\\\": \\\"tag_0777e179da9d\\\", \\\"value\\\": 54920}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_6778a5c9c466\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_0777e179da9d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_6778a5c9c466\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_0777e179da9d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_6778a5c9c466\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_0777e179da9d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_6778a5c9c466\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_0777e179da9d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_6778a5c9c466\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_0777e179da9d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_6778a5c9c466\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_0777e179da9d\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "ca85402f227b38a2dfb883e2"
+  },
+  {
+    "id": 65,
+    "kind": "json",
+    "source": "packets/712d237b.json",
+    "text": "{\"key\": \"key_a672b5155272\", \"records\": [{\"tag\": \"tag_6778a5c9c466\", \"value\": 28986}, {\"tag\": \"tag_0777e179da9d\", \"value\": 54920}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_6778a5c9c466\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_0777e179da9d\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_6778a5c9c466\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_0777e179da9d\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_6778a5c9c466\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_0777e179da9d\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_6778a5c9c466\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_0777e179da9d\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_6778a5c9c466\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_0777e179da9d\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_6778a5c9c466\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_0777e179da9d\", \"status\": \"reviewed\"}]}",
+    "ref": "7b65ad62bff63829bfad184d"
+  },
+  {
+    "id": 66,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/8e70522d.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_72fd2d5e669d\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_77c8fad9c38d\\\", \\\"value\\\": 73855}, {\\\"tag\\\": \\\"tag_983a50f9d5e5\\\", \\\"value\\\": 43663}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_77c8fad9c38d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_983a50f9d5e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_77c8fad9c38d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_983a50f9d5e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_77c8fad9c38d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_983a50f9d5e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_77c8fad9c38d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_983a50f9d5e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_77c8fad9c38d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_983a50f9d5e5\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_77c8fad9c38d\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_983a50f9d5e5\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "62038ebd021695326fe77b57"
+  },
+  {
+    "id": 67,
+    "kind": "json",
+    "source": "packets/8e70522d.json",
+    "text": "{\"key\": \"key_72fd2d5e669d\", \"records\": [{\"tag\": \"tag_77c8fad9c38d\", \"value\": 73855}, {\"tag\": \"tag_983a50f9d5e5\", \"value\": 43663}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_77c8fad9c38d\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_983a50f9d5e5\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_77c8fad9c38d\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_983a50f9d5e5\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_77c8fad9c38d\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_983a50f9d5e5\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_77c8fad9c38d\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_983a50f9d5e5\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_77c8fad9c38d\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_983a50f9d5e5\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_77c8fad9c38d\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_983a50f9d5e5\", \"status\": \"reviewed\"}]}",
+    "ref": "4a74de69740e63c8d62b766c"
+  },
+  {
+    "id": 68,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/9c11c716.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_6d22200593f9\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_68c466248f08\\\", \\\"value\\\": 43276}, {\\\"tag\\\": \\\"tag_c307533f52f2\\\", \\\"value\\\": 27403}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_68c466248f08\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_c307533f52f2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_68c466248f08\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_c307533f52f2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_68c466248f08\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_c307533f52f2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_68c466248f08\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_c307533f52f2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_68c466248f08\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_c307533f52f2\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_68c466248f08\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_c307533f52f2\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "9fc5a1d10577f856c2ed5e52"
+  },
+  {
+    "id": 69,
+    "kind": "json",
+    "source": "packets/9c11c716.json",
+    "text": "{\"key\": \"key_6d22200593f9\", \"records\": [{\"tag\": \"tag_68c466248f08\", \"value\": 43276}, {\"tag\": \"tag_c307533f52f2\", \"value\": 27403}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_68c466248f08\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_c307533f52f2\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_68c466248f08\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_c307533f52f2\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_68c466248f08\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_c307533f52f2\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_68c466248f08\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_c307533f52f2\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_68c466248f08\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_c307533f52f2\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_68c466248f08\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_c307533f52f2\", \"status\": \"reviewed\"}]}",
+    "ref": "8fc3417c16e5516a0b849f05"
+  },
+  {
+    "id": 70,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/b251dd64.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_6b234f5b4495\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_6c1c4c2b2b17\\\", \\\"value\\\": 29976}, {\\\"tag\\\": \\\"tag_90bb5a73ff71\\\", \\\"value\\\": 94513}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_6c1c4c2b2b17\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_90bb5a73ff71\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_6c1c4c2b2b17\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_90bb5a73ff71\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_6c1c4c2b2b17\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_90bb5a73ff71\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_6c1c4c2b2b17\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_90bb5a73ff71\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_6c1c4c2b2b17\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_90bb5a73ff71\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_6c1c4c2b2b17\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_90bb5a73ff71\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "48723fd572d8b920aec31363"
+  },
+  {
+    "id": 71,
+    "kind": "json",
+    "source": "packets/b251dd64.json",
+    "text": "{\"key\": \"key_6b234f5b4495\", \"records\": [{\"tag\": \"tag_6c1c4c2b2b17\", \"value\": 29976}, {\"tag\": \"tag_90bb5a73ff71\", \"value\": 94513}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_6c1c4c2b2b17\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_90bb5a73ff71\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_6c1c4c2b2b17\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_90bb5a73ff71\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_6c1c4c2b2b17\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_90bb5a73ff71\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_6c1c4c2b2b17\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_90bb5a73ff71\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_6c1c4c2b2b17\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_90bb5a73ff71\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_6c1c4c2b2b17\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_90bb5a73ff71\", \"status\": \"reviewed\"}]}",
+    "ref": "2bfbc304b4f0ab4528762c07"
+  },
+  {
+    "id": 72,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/b5d8662e.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_1f0fe135441d\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_97915e3a95e8\\\", \\\"value\\\": 56865}, {\\\"tag\\\": \\\"tag_d3ef3557637b\\\", \\\"value\\\": 15924}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_97915e3a95e8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_d3ef3557637b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_97915e3a95e8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_d3ef3557637b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_97915e3a95e8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_d3ef3557637b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_97915e3a95e8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_d3ef3557637b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_97915e3a95e8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_d3ef3557637b\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_97915e3a95e8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_d3ef3557637b\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "f241f83d95d2f287df60032e"
+  },
+  {
+    "id": 73,
+    "kind": "json",
+    "source": "packets/b5d8662e.json",
+    "text": "{\"key\": \"key_1f0fe135441d\", \"records\": [{\"tag\": \"tag_97915e3a95e8\", \"value\": 56865}, {\"tag\": \"tag_d3ef3557637b\", \"value\": 15924}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_97915e3a95e8\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_d3ef3557637b\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_97915e3a95e8\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_d3ef3557637b\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_97915e3a95e8\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_d3ef3557637b\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_97915e3a95e8\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_d3ef3557637b\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_97915e3a95e8\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_d3ef3557637b\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_97915e3a95e8\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_d3ef3557637b\", \"status\": \"reviewed\"}]}",
+    "ref": "84f339e417dbb18f588e3178"
+  },
+  {
+    "id": 74,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/b9b2f94a.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_c36b57696d87\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_01ec6ca553c7\\\", \\\"value\\\": 38516}, {\\\"tag\\\": \\\"tag_48cf07a5fdd8\\\", \\\"value\\\": 58376}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_01ec6ca553c7\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_48cf07a5fdd8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_01ec6ca553c7\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_48cf07a5fdd8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_01ec6ca553c7\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_48cf07a5fdd8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_01ec6ca553c7\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_48cf07a5fdd8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_01ec6ca553c7\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_48cf07a5fdd8\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_01ec6ca553c7\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_48cf07a5fdd8\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "3a736f20f01c94ddeca6e56c"
+  },
+  {
+    "id": 75,
+    "kind": "json",
+    "source": "packets/b9b2f94a.json",
+    "text": "{\"key\": \"key_c36b57696d87\", \"records\": [{\"tag\": \"tag_01ec6ca553c7\", \"value\": 38516}, {\"tag\": \"tag_48cf07a5fdd8\", \"value\": 58376}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_01ec6ca553c7\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_48cf07a5fdd8\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_01ec6ca553c7\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_48cf07a5fdd8\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_01ec6ca553c7\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_48cf07a5fdd8\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_01ec6ca553c7\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_48cf07a5fdd8\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_01ec6ca553c7\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_48cf07a5fdd8\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_01ec6ca553c7\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_48cf07a5fdd8\", \"status\": \"reviewed\"}]}",
+    "ref": "74c321ca69ff440831f4a8bf"
+  },
+  {
+    "id": 76,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"packets/e0919642.json\", \"offset\": 0, \"total_chars\": 933, \"text\": \"{\\\"key\\\": \\\"key_7b0b98f4de8f\\\", \\\"records\\\": [{\\\"tag\\\": \\\"tag_0f03c3420535\\\", \\\"value\\\": 20859}, {\\\"tag\\\": \\\"tag_83c0748f8e3a\\\", \\\"value\\\": 25105}], \\\"source\\\": \\\"evidence_join_seed_2\\\", \\\"audit\\\": [{\\\"event\\\": 0, \\\"tag\\\": \\\"tag_0f03c3420535\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 1, \\\"tag\\\": \\\"tag_83c0748f8e3a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 2, \\\"tag\\\": \\\"tag_0f03c3420535\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 3, \\\"tag\\\": \\\"tag_83c0748f8e3a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 4, \\\"tag\\\": \\\"tag_0f03c3420535\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 5, \\\"tag\\\": \\\"tag_83c0748f8e3a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 6, \\\"tag\\\": \\\"tag_0f03c3420535\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 7, \\\"tag\\\": \\\"tag_83c0748f8e3a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 8, \\\"tag\\\": \\\"tag_0f03c3420535\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 9, \\\"tag\\\": \\\"tag_83c0748f8e3a\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 10, \\\"tag\\\": \\\"tag_0f03c3420535\\\", \\\"status\\\": \\\"reviewed\\\"}, {\\\"event\\\": 11, \\\"tag\\\": \\\"tag_83c0748f8e3a\\\", \\\"status\\\": \\\"reviewed\\\"}]}\"}",
+    "ref": "0dedd7165dba00218bd2b5e4"
+  },
+  {
+    "id": 77,
+    "kind": "json",
+    "source": "packets/e0919642.json",
+    "text": "{\"key\": \"key_7b0b98f4de8f\", \"records\": [{\"tag\": \"tag_0f03c3420535\", \"value\": 20859}, {\"tag\": \"tag_83c0748f8e3a\", \"value\": 25105}], \"source\": \"evidence_join_seed_2\", \"audit\": [{\"event\": 0, \"tag\": \"tag_0f03c3420535\", \"status\": \"reviewed\"}, {\"event\": 1, \"tag\": \"tag_83c0748f8e3a\", \"status\": \"reviewed\"}, {\"event\": 2, \"tag\": \"tag_0f03c3420535\", \"status\": \"reviewed\"}, {\"event\": 3, \"tag\": \"tag_83c0748f8e3a\", \"status\": \"reviewed\"}, {\"event\": 4, \"tag\": \"tag_0f03c3420535\", \"status\": \"reviewed\"}, {\"event\": 5, \"tag\": \"tag_83c0748f8e3a\", \"status\": \"reviewed\"}, {\"event\": 6, \"tag\": \"tag_0f03c3420535\", \"status\": \"reviewed\"}, {\"event\": 7, \"tag\": \"tag_83c0748f8e3a\", \"status\": \"reviewed\"}, {\"event\": 8, \"tag\": \"tag_0f03c3420535\", \"status\": \"reviewed\"}, {\"event\": 9, \"tag\": \"tag_83c0748f8e3a\", \"status\": \"reviewed\"}, {\"event\": 10, \"tag\": \"tag_0f03c3420535\", \"status\": \"reviewed\"}, {\"event\": 11, \"tag\": \"tag_83c0748f8e3a\", \"status\": \"reviewed\"}]}",
+    "ref": "1b00aee538ec62477246bc72"
+  },
+  {
+    "id": 78,
+    "kind": "json",
+    "source": "experiments\\round2\\dependency_extended\\task_2_full\\trace.json:tool:read",
+    "text": "{\"path\": \"selector.json\", \"offset\": 0, \"total_chars\": 99, \"text\": \"{\\\"required_keys\\\": [\\\"key_1f0fe135441d\\\", \\\"key_74958ff4a78f\\\", \\\"key_72fd2d5e669d\\\", \\\"key_a672b5155272\\\"]}\"}",
+    "ref": "04cc3f1e46135820f0f3a283"
+  },
+  {
+    "id": 79,
+    "kind": "json",
+    "source": "selector.json",
+    "text": "{\"required_keys\": [\"key_1f0fe135441d\", \"key_74958ff4a78f\", \"key_72fd2d5e669d\", \"key_a672b5155272\"]}",
+    "ref": "d272b789d9e62f4034e35097"
+  },
+  {
+    "id": 80,
+    "kind": "log",
+    "source": "rendered_actual_usage_log",
+    "text": "event 0 kind=agent status=ok input=1179 output=83\nevent 1 kind=agent status=ok input=1345 output=83\nevent 2 kind=agent status=ok input=1692 output=222\nevent 3 kind=agent status=ok input=8233 output=33\nevent 4 kind=agent status=ok input=8373 output=103\n",
+    "ref": "089b640cba930f55c2ff3d92"
+  },
+  {
+    "id": 81,
+    "kind": "csv",
+    "source": "runs\\credits-study\\dev_01_full\\workspace\\data.csv",
+    "text": "region,amount\nwest,1\neast,2\nwest,3\neast,4\nwest,5\neast,6\nwest,7\neast,8\nwest,9\neast,10\nwest,11\neast,12\nwest,13\neast,14\nwest,15\neast,16\nwest,17\neast,18\nwest,19\neast,20\nwest,21\neast,22\nwest,23\neast,24\nwest,25\neast,26\nwest,27\neast,28\nwest,29\neast,30\n",
+    "ref": "2e22a2bb5de553c7bcf4f727"
+  },
+  {
+    "id": 82,
+    "kind": "code",
+    "source": "runs\\credits-study\\dev_02_full\\workspace\\src\\service.py",
+    "text": "from config import FACTOR\ndef score(x):\n    return x * FACTOR\n",
+    "ref": "369271485fb5348d4ed07e66"
+  }
+]

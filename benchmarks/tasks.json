@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "generator": "contextlite.benchmark.fixture",
+  "dev_indices": [0,1,2,3,4,5,6,7,8,9],
+  "eval_indices": [100,101,102,103,104,105,106,107,108,109],
+  "categories_by_index_mod_5": ["files","csv","code","document","reuse"],
+  "pressure_file_counts": {"short":4,"medium":12,"long":30},
+  "validator": "answer.json must equal deterministic expected object",
+  "expected_answer_location": "host verifier only, outside agent workspace"
+}

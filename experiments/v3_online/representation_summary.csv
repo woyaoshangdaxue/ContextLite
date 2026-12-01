@@ -1,0 +1,4 @@
+strategy,runs,correct,normal_completion,local_input_tokens,local_output_tokens,provider_input_tokens,provider_output_tokens,provider_usage_calls,reported_credits,credits_missing_calls,unknown_http_charges,api_calls,amortized_credits_per_correct,latency
+original,4,4,,1479,207,,,0,2.9326133759999995,0,0,4,0.7331533439999999,23.237237800029106
+compact,4,4,,1378,207,,,0,2.5917852399999997,0,0,4,0.6479463099999999,18.704526500077918
+v3,4,4,,1258,207,,,0,3.2493105919999996,0,0,4,0.8123276479999999,21.34810629999265

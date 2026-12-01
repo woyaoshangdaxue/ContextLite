@@ -1,0 +1,5 @@
+strategy,turns,cumulative_input_tokens,peak_context,evidence_retained,evidence_checks,restore_correct,restore_tests,unavailable_summary_attempts,counterfactual_summary_input_tokens
+full,15,63273,8589,9,9,3,3,0,0
+masking,15,30766,3281,3,9,0,3,0,0
+v2,15,41127,8057,3,9,0,3,3,3694
+v3,15,49396,6433,9,9,3,3,0,0

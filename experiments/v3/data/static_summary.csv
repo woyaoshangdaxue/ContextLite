@@ -1,0 +1,5 @@
+method,samples,original_tokens,encoded_tokens,token_reduction,semantic_correct,byte_correct,archive_correct,original_bytes,encoded_bytes,byte_reduction,median_compression_ms,median_encode_decode_ms
+original,83,28696,28696,0.0,83,83,83,68584,68584,0.0,0.0004,0.0008
+json_compact,83,28696,25852,0.0991078896013382,83,6,83,68584,65674,0.04242972121777677,0.0557,0.0562
+fixed_truncate,83,28696,18319,0.36161834402007254,23,23,83,68584,43324,0.36830747696255683,0.1963,0.1966
+structure,83,28696,22517,0.2153261778645107,83,6,83,68584,51562,0.24819199813367554,0.7064,0.8191

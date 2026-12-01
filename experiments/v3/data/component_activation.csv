@@ -1,0 +1,13 @@
+trace,strategy,structure,hash_dedup,hard_keep,offload_view,exact_restore_probes
+task_0_full,full,0,0,0,0,0
+task_0_full,masking,0,0,0,0,0
+task_0_full,v2,0,0,0,0,0
+task_0_full,v3,10,0,14,1,1
+task_1_full,full,0,0,0,0,0
+task_1_full,masking,0,0,0,0,0
+task_1_full,v2,0,0,0,0,0
+task_1_full,v3,10,0,14,1,1
+task_2_full,full,0,0,0,0,0
+task_2_full,masking,0,0,0,0,0
+task_2_full,v2,0,0,0,0,0
+task_2_full,v3,10,0,14,1,1

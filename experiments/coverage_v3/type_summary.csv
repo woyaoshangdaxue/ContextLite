@@ -1,0 +1,13 @@
+kind,strategy,offline_correct,offline_cases,scripted_input_estimate,scripted_output_action_estimate,peak_estimate,offline_latency_ms,scripted_steps,recall_calls,recall_nonempty,component_activation,online_success_rate,reported_credits,online_latency
+json,full,3,3,81032,1580,6971,709.9703999701887,23,0,0,{},,,
+json,compact,3,3,67429,1580,5376,677.3147002095357,23,0,0,"{""compact_serialization"": 77}",,,
+json,v3,3,3,59897,1580,3867,843.6174001544714,23,0,0,"{""structure"": 16}",,,
+csv,full,3,3,51671,1307,3394,448.4811000293121,21,0,0,{},,,
+csv,compact,3,3,50291,1307,3275,571.0393000626937,21,0,0,"{""compact_serialization"": 63}",,,
+csv,v3,3,3,52419,1307,3626,815.4020998626947,21,0,0,"{""structure"": 4}",,,
+logs,full,3,3,59485,1378,4697,428.83280012756586,21,0,0,{},,,
+logs,compact,3,3,57376,1378,4546,578.2668001484126,21,0,0,"{""compact_serialization"": 63}",,,
+logs,v3,3,3,77657,1686,8110,916.4021000033244,24,5,5,"{""structure"": 7, ""offload_view"": 10, ""hard_keep"": 5}",,,
+history,full,3,3,104786,2720,6297,656.2425000593066,27,12,12,{},,,
+history,compact,3,3,88785,2720,5227,839.078699820675,27,12,12,"{""compact_serialization"": 117}",,,
+history,v3,3,3,140168,3597,8692,2154.8883999930695,33,27,27,"{""structure"": 36, ""hard_keep"": 30, ""offload_view"": 30}",,,
